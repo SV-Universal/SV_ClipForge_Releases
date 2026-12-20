@@ -4,7 +4,13 @@
 
 **[⬇️ Скачать последний релиз](https://github.com/SV-Universal/SV_ClipForge_Releases/releases/latest)** · **[🐛 Сообщить об ошибке / предложить идею](https://github.com/SV-Universal/SV_ClipForge_Releases/issues/new)**
 
----
+<table>
+  <tr>
+    <td><img width="100%" alt="Настройки" src="https://github.com/user-attachments/assets/64707e88-298a-479a-818e-1db2cddcbf81" /></td>
+    <td><img width="100%" alt="Тема Арктика" src="https://github.com/user-attachments/assets/cff3b622-d091-4f9c-82c5-6234cc1419d4" /></td>
+    <td><img width="100%" alt="Тема Графит" src="https://github.com/user-attachments/assets/f6a62a24-6524-4f5f-b4cb-a1c3c92eff01" /></td>
+  </tr>
+</table>
 
 ## Возможности
 
